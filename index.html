@@ -1,10 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Evolution 9 — IT consulting &amp; custom software</title>
-<meta name="description" content="Evolution 9 helps businesses plan software projects, build web and mobile apps, and connect the tools they use every day.">
+<title>Evolution 9 — IT Consulting &amp; Custom Software in Copenhagen</title>
+<meta name="description" content="Evolution 9 is an IT consultancy in Copenhagen, Denmark. We help businesses plan software projects, build web and mobile apps and integrate their systems.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#fafbfd">
@@ -14,8 +14,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Evolution 9">
 <meta property="og:url" content="https://evolution9tech.com/">
-<meta property="og:title" content="Evolution 9 — IT consulting &amp; custom software">
-<meta property="og:description" content="IT consulting, web and mobile app development, and system integration for businesses.">
+<meta property="og:title" content="Evolution 9 — IT Consulting &amp; Custom Software in Copenhagen">
+<meta property="og:description" content="Evolution 9 is a Copenhagen IT consultancy offering custom software development, web and mobile apps, and system integration.">
 <meta property="og:image" content="https://evolution9tech.com/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,10 +29,12 @@
       "@type": "Organization",
       "@id": "https://evolution9tech.com/#organization",
       "name": "Evolution 9",
-      "alternateName": "Evolution 9 Technology",
+      "legalName": "Evolution 9",
+      "identifier": {"@type": "PropertyValue", "propertyID": "CVR", "value": "34357870"},
+      "address": {"@type": "PostalAddress", "addressLocality": "Copenhagen", "addressCountry": "DK"},
       "url": "https://evolution9tech.com/",
       "logo": "https://evolution9tech.com/logo.png",
-      "description": "IT consulting, web and mobile app development, and system integration for businesses."
+      "description": "Evolution 9 is a Copenhagen IT consultancy offering custom software development, web and mobile apps, and system integration."
     },
     {
       "@type": "WebSite",
@@ -62,9 +64,10 @@ header{height:92px;border-bottom:1px solid var(--line)}
 nav,.actions{gap:34px;font-size:15px;font-weight:700}
 .btn{gap:20px;padding:14px 24px;border-radius:40px;background:var(--blue);color:white;font-weight:700;font-size:15px;justify-content:center}
 .btn:hover{color:white;background:#122ccd}
-header .btn{background:var(--ink);padding:11px 21px}
+header .btn{min-height:44px;background:var(--ink);padding:11px 21px}
 header .btn:hover{background:var(--blue)}
 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.symbols{position:absolute;width:0;height:0}
 .hero{display:grid;grid-template-columns:56% 44%;align-items:center;padding:clamp(56px,5.2vw,80px) 0}
 .label{display:flex;align-items:center;gap:12px;color:var(--blue);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}
 .label:before{content:"";width:30px;height:2px;background:currentColor}
@@ -74,7 +77,7 @@ h1 span{color:var(--blue)}
 p{color:var(--muted)}
 .hero p{font-size:clamp(17px,1.45vw,21px);max-width:25em;text-wrap:balance;letter-spacing:-.02em}
 .actions{margin-top:34px}
-.more{display:flex;gap:10px;align-items:center}
+.more{min-height:44px;display:flex;gap:10px;align-items:center}
 .art{position:relative}
 .art img{width:88%;height:auto;display:block;margin:auto;position:relative;aspect-ratio:1;object-fit:contain;transform:scale(1.12)}
 .art:before{content:"";position:absolute;bottom:-8%;height:13%;width:90%;left:5%;background:radial-gradient(ellipse,#23358e28,transparent 67%);filter:blur(6px)}
@@ -89,25 +92,29 @@ h3{font-size:24px;line-height:1.25;letter-spacing:-.04em;margin:21px 0 12px}
 .split{display:grid;grid-template-columns:44% 1fr;gap:5%}
 .split h2{margin-top:18px}
 details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;font-size:21px;font-weight:700;padding:18px 0;letter-spacing:-.03em}
+summary{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;list-style:none;font-size:21px;font-weight:700;padding:18px 0;letter-spacing:-.03em}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";float:right;color:var(--blue)}
+summary:after{content:"+";flex:none;color:var(--blue)}
 details[open] summary:after{content:"−"}
 details p{padding:0 24px 24px 0}
 .contact{gap:25px}
-.contact p{margin-top:16px}
+.contact p{margin-top:16px;max-width:34em}
 .skip{position:absolute;left:1rem;top:-8rem;padding:10px;background:white;z-index:1}
 .skip:focus{top:1rem}
 :focus-visible{outline:3px solid #2141d4;outline-offset:5px}
 main:focus{outline:none}
-footer a{padding:10px 0}
+footer a{padding:11px 0}
+.company{display:flex;align-items:center;flex-wrap:wrap;column-gap:16px;color:var(--muted)}
+.company strong{color:var(--ink)}
+footer .company{margin-right:auto}
+@media(max-width:850px){footer .company{width:100%}}
 footer{flex-wrap:wrap;gap:8px 16px;border-top:1px solid var(--line);padding:26px 0;font-size:14px}
 @media(max-width:900px){
 nav{gap:18px}.actions{gap:20px}.btn,.more{font-size:14px}.btn{padding:12px 17px;gap:10px}article{padding:0 7%}h3{font-size:21px}
 }
 @media(max-width:760px){
-header{height:74px}.brand{font-size:21px;gap:7px}.brand img{width:28px}nav{display:none}header .btn{font-size:13px;padding:9px 14px}
-.hero,.split,.grid{display:block}.hero{padding:48px 0 38px}h1{font-size:min(10.3vw,64px);margin:18px 0}.hero p{font-size:16px}.actions{margin-top:25px;gap:6vw}.more{gap:5px}.art{width:min(78%,360px);margin:40px auto 12px}
+header{height:auto;flex-wrap:wrap;padding-top:14px;row-gap:6px}.brand{font-size:21px;gap:7px}.brand img{width:28px}nav{order:3;width:100%;justify-content:space-between;font-size:14px}nav a{display:flex;align-items:center;min-height:44px}header .btn{font-size:13px;padding:9px 14px}
+.hero,.split,.grid{display:block}.hero{padding:34px 0 38px}h1{font-size:min(10.3vw,64px);margin:18px 0}.hero p{font-size:16px}.actions{margin-top:25px;gap:6vw}.more{gap:5px}.art{width:min(78%,360px);margin:40px auto 12px}
 section:not(.hero){padding:42px 0}.grid{margin:0}article,article:first-child{padding:32px 0 0 56px;border:none;position:relative}article svg{position:absolute;left:0;width:36px;height:36px}h3{margin:0 0 8px}p{font-size:16px}.split h2{margin-bottom:18px}.contact{flex-direction:column;align-items:start}.label{font-size:11px}
 }
 @media(max-width:365px){.actions{gap:13px}.btn,.more{font-size:12px}.brand{font-size:18px}}
@@ -116,7 +123,7 @@ section:not(.hero){padding:42px 0}.grid{margin:0}article,article:first-child{pad
 </head>
 <body id="top">
 <a class="skip" href="#content">Skip to content</a>
-<svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol></svg>
+<svg class="symbols" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol></svg>
 <div class="wrap">
 <header>
   <a class="brand" href="#top"><img src="/mark.svg" width="35" height="35" alt="">Evolution 9</a>
@@ -127,8 +134,8 @@ section:not(.hero){padding:42px 0}.grid{margin:0}article,article:first-child{pad
 <!-- Edit the introduction here -->
 <section class="hero">
   <div>
-    <div class="label">Evolution 9 Technology</div>
-    <h1>IT consulting &amp;<br>custom software<span>.</span></h1>
+    <div class="label">Copenhagen, Denmark</div>
+    <h1>IT consulting &amp; <br>custom software<span>.</span></h1>
     <p>We help businesses choose the right technology, build web and mobile apps, and connect the tools they already use.</p>
     <div class="actions">
       <a class="btn" href="#contact">Let’s talk <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -136,8 +143,8 @@ section:not(.hero){padding:42px 0}.grid{margin:0}article,article:first-child{pad
     </div>
   </div>
   <div class="art"><img src="/wave.webp" width="1000" height="1000"
-    srcset="/wave-560.webp 560w, /wave.webp 1000w"
-    sizes="(max-width: 760px) min(77vw, 404px), min(39vw, 538px)" alt="" fetchpriority="high"></div>
+    srcset="/wave-560.webp 560w, /wave-760.webp 760w, /wave.webp 1000w"
+    sizes="(max-width: 760px) min(68vw, 355px), min(39vw, 538px)" alt="" fetchpriority="high"></div>
 </section>
 <!-- Edit the three service descriptions here -->
 <section id="services">
@@ -169,11 +176,11 @@ section:not(.hero){padding:42px 0}.grid{margin:0}article,article:first-child{pad
   </div>
 </section>
 <section id="contact" class="contact">
-  <div><h2>Let’s talk</h2><p>Tell Vipul Nandaniya what you’re working on and where you need help.</p></div>
+  <div><h2>Let’s talk</h2><p>Email Vipul Nandaniya with a brief description of your project and the problem you’d like to solve.</p></div>
   <a class="btn" href="mailto:nandaniya.vipul@gmail.com">nandaniya.vipul@gmail.com <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </section>
 </main>
-<footer><span>© Evolution 9</span><a href="/privacy.html">Privacy</a><a href="#top">Back to top ↑</a></footer>
+<footer><div class="company"><strong>© Evolution 9</strong><span>Copenhagen, Denmark</span><span>CVR 34357870</span></div><a href="/privacy.html">Privacy</a><a href="#top">Back to top ↑</a></footer>
 </div>
 </body>
 </html>
