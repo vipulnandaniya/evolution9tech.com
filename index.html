@@ -5,10 +5,49 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Evolution 9 — IT consulting &amp; custom software</title>
 <meta name="description" content="Evolution 9 helps businesses plan software projects, build web and mobile apps, and connect the tools they use every day.">
-<link rel="icon" href="mark.svg">
-<link rel="preload" as="font" type="font/woff2" href="manrope.woff2" crossorigin>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#fafbfd">
+<link rel="icon" type="image/svg+xml" href="/mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://evolution9tech.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Evolution 9">
+<meta property="og:url" content="https://evolution9tech.com/">
+<meta property="og:title" content="Evolution 9 — IT consulting &amp; custom software">
+<meta property="og:description" content="IT consulting, web and mobile app development, and system integration for businesses.">
+<meta property="og:image" content="https://evolution9tech.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evolution 9 — IT consulting and custom software, with a blue digital wave">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://evolution9tech.com/#organization",
+      "name": "Evolution 9",
+      "alternateName": "Evolution 9 Technology",
+      "url": "https://evolution9tech.com/",
+      "logo": "https://evolution9tech.com/logo.png",
+      "description": "IT consulting, web and mobile app development, and system integration for businesses."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://evolution9tech.com/#website",
+      "url": "https://evolution9tech.com/",
+      "name": "Evolution 9",
+      "inLanguage": "en",
+      "publisher": {"@id": "https://evolution9tech.com/#organization"}
+    }
+  ]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="/manrope.woff2" crossorigin>
 <style>
-@font-face{font-family:Manrope;src:url(manrope.woff2);font-weight:200 800;font-display:swap}
+@font-face{font-family:Manrope;src:url(/manrope.woff2);font-weight:200 800;font-display:swap}
 *{box-sizing:border-box}
 html{--blue:#2445fa;--ink:#10121c;--muted:#535a69;--line:#dce0e8;scroll-behavior:smooth}
 body{margin:0;background:#fafbfd;color:var(--ink);font:500 17px/1.65 Manrope,Arial,sans-serif}
@@ -19,7 +58,7 @@ header,nav,.brand,.btn,.actions,footer,.contact{display:flex;align-items:center}
 header,footer,.contact{justify-content:space-between}
 header{height:92px;border-bottom:1px solid var(--line)}
 .brand{font-size:25px;letter-spacing:-1.4px;font-weight:800;gap:10px}
-.brand img{width:35px}
+.brand img{width:35px;height:auto}
 nav,.actions{gap:34px;font-size:15px;font-weight:700}
 .btn{gap:20px;padding:14px 24px;border-radius:40px;background:var(--blue);color:white;font-weight:700;font-size:15px;justify-content:center}
 .btn:hover{color:white;background:#122ccd}
@@ -37,7 +76,7 @@ p{color:var(--muted)}
 .actions{margin-top:34px}
 .more{display:flex;gap:10px;align-items:center}
 .art{position:relative}
-.art img{width:88%;display:block;margin:auto;position:relative;aspect-ratio:1;object-fit:contain;transform:scale(1.12)}
+.art img{width:88%;height:auto;display:block;margin:auto;position:relative;aspect-ratio:1;object-fit:contain;transform:scale(1.12)}
 .art:before{content:"";position:absolute;bottom:-8%;height:13%;width:90%;left:5%;background:radial-gradient(ellipse,#23358e28,transparent 67%);filter:blur(6px)}
 section:not(.hero){border-top:1px solid var(--line);padding:65px 0 78px}
 h2{font-size:clamp(36px,3.7vw,54px);letter-spacing:-.055em;line-height:1.16;font-weight:720}
@@ -57,7 +96,12 @@ details[open] summary:after{content:"−"}
 details p{padding:0 24px 24px 0}
 .contact{gap:25px}
 .contact p{margin-top:16px}
-footer{border-top:1px solid var(--line);padding:26px 0;font-size:14px}
+.skip{position:absolute;left:1rem;top:-8rem;padding:10px;background:white;z-index:1}
+.skip:focus{top:1rem}
+:focus-visible{outline:3px solid #2141d4;outline-offset:5px}
+main:focus{outline:none}
+footer a{padding:10px 0}
+footer{flex-wrap:wrap;gap:8px 16px;border-top:1px solid var(--line);padding:26px 0;font-size:14px}
 @media(max-width:900px){
 nav{gap:18px}.actions{gap:20px}.btn,.more{font-size:14px}.btn{padding:12px 17px;gap:10px}article{padding:0 7%}h3{font-size:21px}
 }
@@ -71,14 +115,15 @@ section:not(.hero){padding:42px 0}.grid{margin:0}article,article:first-child{pad
 </style>
 </head>
 <body id="top">
+<a class="skip" href="#content">Skip to content</a>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol></svg>
 <div class="wrap">
 <header>
-  <a class="brand" href="#top"><img src="mark.svg" alt="">Evolution 9</a>
-  <nav><a href="#services">Services</a><a href="#approach">Approach</a><a href="#contact">Contact</a></nav>
+  <a class="brand" href="#top"><img src="/mark.svg" width="35" height="35" alt="">Evolution 9</a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#approach">Approach</a><a href="#contact">Contact</a></nav>
   <a class="btn" href="mailto:nandaniya.vipul@gmail.com">Get in touch <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </header>
-<main>
+<main id="content" tabindex="-1">
 <!-- Edit the introduction here -->
 <section class="hero">
   <div>
@@ -90,11 +135,13 @@ section:not(.hero){padding:42px 0}.grid{margin:0}article,article:first-child{pad
       <a class="more" href="#services">Our services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
     </div>
   </div>
-  <div class="art"><img src="wave.webp" alt="" fetchpriority="high"></div>
+  <div class="art"><img src="/wave.webp" width="1000" height="1000"
+    srcset="/wave-560.webp 560w, /wave.webp 1000w"
+    sizes="(max-width: 760px) min(77vw, 404px), min(39vw, 538px)" alt="" fetchpriority="high"></div>
 </section>
 <!-- Edit the three service descriptions here -->
 <section id="services">
-  <h2>What we do</h2>
+  <h2>IT services</h2>
   <div class="grid">
     <article>
       <svg viewBox="0 0 40 40" aria-hidden="true"><path d="m20 3 17 9-17 9-17-9zM3 20l17 9 17-9M3 28l17 9 17-9"/></svg>
@@ -104,7 +151,7 @@ section:not(.hero){padding:42px 0}.grid{margin:0}article,article:first-child{pad
     <article>
       <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="5" width="36" height="30" rx="4"/><path d="M2 13h36M8 9h.2M13 9h.2M14 20l-5 4 5 4m12-8 5 4-5 4m-4-10-4 12"/></svg>
       <h3>Web &amp; mobile apps</h3>
-      <p>Give customers a simpler way to book, order or manage their account with an app built around their needs.</p>
+      <p>We build web and mobile apps that let customers book appointments, place orders and manage their accounts.</p>
     </article>
     <article>
       <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="13" height="13" rx="3"/><rect x="24" y="24" width="13" height="13" rx="3"/><path d="M23 9h5q3 0 3 3v5M9 23v5q0 3 3 3h5"/></svg>
@@ -122,11 +169,11 @@ section:not(.hero){padding:42px 0}.grid{margin:0}article,article:first-child{pad
   </div>
 </section>
 <section id="contact" class="contact">
-  <div><h2>Let’s talk</h2><p>Tell Vipul what you’re working on and where you need help.</p></div>
+  <div><h2>Let’s talk</h2><p>Tell Vipul Nandaniya what you’re working on and where you need help.</p></div>
   <a class="btn" href="mailto:nandaniya.vipul@gmail.com">nandaniya.vipul@gmail.com <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </section>
 </main>
-<footer><span>© Evolution 9</span><a href="#top">Back to top ↑</a></footer>
+<footer><span>© Evolution 9</span><a href="/privacy.html">Privacy</a><a href="#top">Back to top ↑</a></footer>
 </div>
 </body>
 </html>
